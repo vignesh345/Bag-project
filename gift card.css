@@ -1,0 +1,344 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+body{
+  opacity: 0;
+  transition: opacity 1s ease-in;
+}
+body.fade-in {
+  opacity: 1;
+}
+.heading{
+    width: 100%;
+    height: 150px;
+    background-color:#000000;
+    color: rgb(255, 250, 250);
+    position:fixed;
+    opacity: 0.6;
+    font-size: 18px;
+    padding-top: 30px;
+}
+.navbar ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      float: right;
+      
+      
+    }
+    
+
+    .navbar ul li {
+      position: relative;
+    }
+
+    .navbar ul li a  {
+      display: block;
+      padding: 10px 20px;
+      color: #fff;
+      text-decoration: none;
+     
+    }
+
+    .navbar ul li a:hover {
+      background: #555;
+    }
+
+    /* Dropdown menu */
+    .navbar ul li ul {
+      position: absolute;
+      /* top: 100%; */
+      left: 0;
+      background: #444;
+      min-width: 150px;
+      display: none;
+      flex-direction: column;
+      /* z-index: 99; */
+    }
+
+    .navbar ul li ul li a {
+      padding: 10px;
+      color: #fff;
+      border-bottom: 1px solid #555;
+    }
+    .searchbottom{
+      border-bottom: 1px solid rgb(255, 255, 255);
+    }
+
+    .navbar ul li ul li a:hover {
+      background: #666;
+    }
+
+    /* Show dropdown on hover */
+    .navbar ul li:hover > ul {
+      display: flex;
+    }
+
+ /* .h3,ul,li,.dropdown{
+  display: inline;
+  margin: 7px;
+  padding: 10px;
+  margin-left: 20px;
+  
+} */
+#full{
+    width: 100%;
+    height: 95vw;
+    background-color: rgb(0, 0, 0);
+    color: white;
+    
+}
+p,h1{
+    display: inline;
+    
+}
+.text{
+    padding-top: 160px;
+    margin-left: 350px;
+    
+    
+}
+.img{
+    margin-left: 300px;
+    margin-top: 30px;
+}
+.imgtext{
+    width: 400px;
+    height: 500px;
+    background-color: rgb(0, 0, 0);
+    margin-left: 860px;
+    margin-top: -550px;
+    color: white;
+    padding-top: 10px;
+}
+.button{
+  margin-left: 30px;
+}
+.button:hover{
+  cursor: pointer;
+  transform: scale(0.1);
+}
+.button1{
+  width: 30px;
+  height: 30px;
+}
+.ah{
+  text-decoration: none;
+  color: rgb(255, 255, 255);
+}
+.amount{
+  width: 40px;
+  height: 40px;
+  margin: 10px;
+}
+.for{
+  width: 200px;
+  height: 40px;
+  color: #fff;
+  background-color: black;
+  border: 2px;
+  border-color: white;
+  border-style: solid;
+}
+.for:hover{
+     transform: scale(0.2);
+     cursor: pointer;
+     
+}
+.for1{
+
+  width: 150px;
+  height: 40px;
+  color: #fff;
+  background-color: black;
+  border: 2px;
+  border-color: white;
+  border-style: solid;
+  margin-left: 5px;
+}
+.for1:hover{
+     transform: scale(0.2);
+     cursor: pointer;
+     
+}
+.for2{
+  width: 350px;
+  height: 40px;
+  color: #fff;
+  background-color: black;
+  border: 2px;
+  border-color: white;
+  border-style: solid;
+  margin-left: 5px;
+}
+.for2:hover{
+     transform: scale(0.2);
+     cursor: pointer;
+     
+}
+.for3{
+  width: 350px;
+  height: 40px;
+  color: #000000;
+  background-color: rgb(255, 255, 255);
+  border: 2px;
+  border-color: white;
+  border-style: solid;
+  margin-left: 5px;
+}
+.for3:hover{
+     transform: scale(0.2);
+     cursor: pointer;
+    
+}
+.in1{
+  width: 350px;
+  height: 40px;
+  border: 2px;
+  border-color: black;
+  border-style: solid;
+}
+.in2{
+  width: 350px;
+  height: 150px;
+}
+.l1{
+  margin-top: 10px;
+}
+.bu2{
+  width: 350px;
+  height: 40px;
+}
+.bu2:hover{
+  cursor: pointer;
+  transform: scale(0.2);
+  
+}
+/* ============================= */
+/* 📱 MOBILE RESPONSIVE DESIGN */
+/* ============================= */
+@media screen and (max-width: 768px) {
+  /* General reset */
+  body {
+    font-size: 14px;
+    overflow-x: hidden;
+  }
+
+  .heading {
+    height: auto;
+    padding: 15px;
+    font-size: 16px;
+    text-align: center;
+    opacity: 0.9;
+    position: fixed;
+  }
+
+  /* Navbar */
+  .navbar ul {
+    flex-direction: column;
+    align-items: center;
+    float: none;
+    background: rgba(0, 0, 0, 0.95);
+    width: 100%;
+    position: relative;
+    margin-top: 10px;
+  }
+
+  .navbar ul li a {
+    padding: 10px;
+    display: block;
+    text-align: center;
+    font-size: 15px;
+  }
+
+  /* Full Section */
+  #full {
+    height: auto;
+    width: 100%;
+    padding: 20px 10px;
+    text-align: center;
+  }
+
+  /* Text section */
+  .text {
+    padding-top: 120px;
+    margin-left: 0;
+    text-align: center;
+  }
+
+  /* Image */
+  .img {
+    width: 90%;
+    margin: 20px auto;
+    display: block;
+  }
+
+  /* Right-side product info box */
+  .imgtext {
+    width: 90%;
+    height: auto;
+    margin: 20px auto;
+    text-align: left;
+    padding: 20px;
+  }
+
+  /* Buttons and forms */
+  .for, .for1, .for2, .for3, .in1, .in2, .bu2 {
+    width: 90%;
+    margin: 10px auto;
+    display: block;
+  }
+
+  .for:hover, .for1:hover, .for2:hover, .for3:hover, .bu2:hover {
+    transform: scale(1.03);
+  }
+
+  .amount {
+    width: 35px;
+    height: 35px;
+  }
+
+  .button {
+    margin-left: 0;
+    display: flex;
+    justify-content: center;
+  }
+
+  .button:hover {
+    transform: scale(1.03);
+  }
+
+  /* Footer or bottom padding */
+  .l1 {
+    text-align: center;
+  }
+}
+
+/* ============================= */
+/* 📱 EXTRA SMALL (Phones <480px) */
+/* ============================= */
+@media screen and (max-width: 480px) {
+  .heading {
+    font-size: 14px;
+  }
+
+  .navbar ul li a {
+    font-size: 13px;
+  }
+
+  .text {
+    padding-top: 100px;
+  }
+
+  .imgtext {
+    font-size: 14px;
+    padding: 15px;
+  }
+
+  .for, .for1, .for2, .for3, .in1, .in2, .bu2 {
+    width: 95%;
+  }
+}
+

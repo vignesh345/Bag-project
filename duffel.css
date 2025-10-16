@@ -1,0 +1,511 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+body{
+  opacity: 0;
+  transition: opacity 1s ease-in;
+}
+body.fade-in {
+  opacity: 1;
+}
+.heading{
+    width: 100%;
+    height: 150px;
+    background-color:rgb(37, 35, 35);
+    color: white;
+    position: fixed;
+    opacity: 0.6;
+    font-size: 18px;
+    padding-top: 30px;
+}
+.searchbottom{
+      border-bottom: 1px solid rgb(255, 255, 255);
+    }
+.navbar ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      float: right;
+      
+      
+    }
+    
+
+    .navbar ul li {
+      position: relative;
+    }
+
+    .navbar ul li a  {
+      display: block;
+      padding: 10px 20px;
+      color: #fff;
+      text-decoration: none;
+     
+    }
+
+    .navbar ul li a:hover {
+      background: #555;
+    }
+
+    /* Dropdown menu */
+    .navbar ul li ul {
+      position: absolute;
+      /* top: 100%; */
+      left: 0;
+      background: #444;
+      min-width: 150px;
+      display: none;
+      flex-direction: column;
+      /* z-index: 99; */
+    }
+
+    .navbar ul li ul li a {
+      padding: 10px;
+      color: #fff;
+      border-bottom: 1px solid #555;
+    }
+
+    .navbar ul li ul li a:hover {
+      background: #666;
+    }
+
+    /* Show dropdown on hover */
+    .navbar ul li:hover > ul {
+      display: flex;
+    }
+
+
+
+
+
+   .main-div{
+     position:absolute;
+    background-color: rgb(0, 0, 0);
+    width: 99vw;
+    height:175vw;
+    z-index: -2;
+    
+   
+   }
+
+   .main-div p{
+    color: rgb(255, 255, 255);
+   }
+
+   .main-div .home{
+    position: absolute;
+    margin-top: 17%;
+    margin-left: 2.1%;
+    list-style: none;
+   }
+
+   .main-div a{
+    text-decoration: none;
+    color: #ffffff;
+   }
+
+   .main-div .All-Product{
+    position: absolute;
+    margin-top: 17%;
+    margin-left: 7%;
+   }
+
+   .main-div .Browse{
+    position: absolute;
+    margin-top: 1%;
+    margin-left: 2%;
+    font-size: 24px;
+    font-weight: 20px;
+    color: #ffffff;
+   }
+
+   .main-div .hr{
+    position: absolute;
+    width: 12vw; 
+    margin-top: 4%;
+    margin-left:2.0%;
+    color: #111;
+   }
+
+   .main-div .all-pro{
+    position: absolute;
+    margin-top: 5%;
+    margin-left: 2.2%;
+    font-size: 17px;
+    color: #ffffff;
+   }
+  
+   .main-div .best-sell{
+    position: absolute;
+    margin-top: 7%;
+    margin-left: 2.2%;
+    font-size: 17px;
+    color: black;
+   }
+
+   .main-div .Comp{
+    position: absolute;
+    margin-top: 9%;
+    margin-left: 2.2%;
+    font-size: 17px;
+   }
+
+   .main-div .Drone-cam{
+    position: absolute;
+    margin-top: 11%;
+    margin-left: 2.2%;
+    font-size: 17px;
+   }
+
+   .main-div .Home-bs{
+    position: absolute;
+    margin-top: 13%;
+    margin-left: 2.2%;
+   }
+
+   .main-div .Home-ps{
+    position: absolute;
+    margin-top: 37.8%;
+    margin-left: 2.2%;
+    font-size: 17px;
+   }
+
+   .main-div .Mobile{
+    position: absolute;
+    font-size: 17px;
+    margin-left: 2.2%;
+    margin-top: 39.9%;
+   }
+
+   .main-div .Sale{
+    position: absolute;
+    font-size: 17px;
+    margin-top: 42%;
+    margin-left: 2.2%;
+   }
+
+   .main-div .Speakers{
+    position: absolute;
+    font-size: 17px;
+    margin-top: 44.1%;
+    margin-left: 2.2%;
+   }
+
+   .main-div .Tab{
+    position:absolute;
+    font-size: 17px;
+    margin-top: 46.2%;
+    margin-left: 2.2%;
+   }
+
+   .main-div .TV-hoci{
+    position: absolute;
+    font-size: 17px;
+    margin-top: 48.4%;
+    margin-left: 2.2%;
+   }
+
+   .main-div .Wear-tech{
+    position: absolute;
+    font-size: 17px;
+    margin-top: 50.6%;
+    margin-left: 2.2%;
+  }
+
+  .main-div .Product{
+    position: absolute;
+    font-size: 47px;
+    margin-top: 22.8%;
+    margin-left: 18%;
+    font-weight: bold;
+    color: #111;
+  }
+
+  .main-div .Prod{
+  position: absolute;
+   margin-top: 30%;
+   margin-left:18% ;
+   color: #111;
+  }
+  .pro{
+    color: rgb(255, 255, 255);
+    margin-top: 280px;
+    position: absolute;
+    margin-left: 30px;
+    font-size: 60px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+
+  }
+  .pro1{
+    color: rgb(255, 255, 255);
+    margin-top: 360px;
+    
+    margin-left: 30px;
+  } 
+   /* js */
+  .fil-box {
+      width: 200px;
+      padding: 15px;
+      border: 1px solid #ccc;
+      border-radius: 10px;
+      margin-top: 240px;
+      margin-left: 30px;
+    }
+    .fil-title {
+      font-size: 18px;
+      font-weight: bold;
+      margin-bottom: 10px;
+      
+    }
+    .range-cont {
+      position: relative;
+      height: 40px;
+      
+    }
+    input[type="range"] {
+      position: absolute;
+      width: 100%;
+      top: 10px;
+      pointer-events: none;
+      -webkit-appearance: none;
+      background: none;
+      
+    }
+    input[type="range"]::-webkit-slider-thumb {
+      pointer-events: auto;
+      -webkit-appearance: none;
+      height: 16px;
+      width: 16px;
+      border-radius: 50%;
+      background: #c81313;
+      cursor: pointer;
+    }
+    .price-val {
+      margin-top: 15px;
+      display: flex;
+      justify-content: space-between;
+      font-weight: bold;
+      color: white;
+    }
+    .img1{
+      
+      width: fit-content;
+      margin-left: 300px;
+      margin-top: -300px;
+      transition: transform 0.5s ease;
+      
+    }
+    .img1:hover{
+      transform: scale(0.8);
+    }
+    .img2{
+      
+      width: fit-content;
+      margin-left: 930px;
+      margin-top: -610px;
+      transition: transform 0.5s ease;
+    }
+    .img2:hover{
+      transform: scale(0.8);
+    }
+    .img3{
+      
+      width: fit-content;
+      margin-left: 300px;
+      margin-top: 20px;
+      transition: transform 0.5s ease;
+
+    }
+    .img3:hover{
+      transform: scale(0.8);
+    }
+    .img4{
+      
+      width: fit-content;
+      margin-left: 930px;
+      margin-top: -615px;
+      transition: transform 0.5s ease;
+    }
+    .img4:hover{
+      transform: scale(0.8);
+    }
+    .img5{
+      
+      width: fit-content;
+      margin-left: 300px;
+      margin-top: 20px;
+      transition: transform 0.5s ease;
+    }
+    .img5:hover{
+      transform: scale(0.8);
+    }
+    .img6{
+       
+      width: fit-content;
+      margin-left: 930px;
+      margin-top: -615px;
+      transition: transform 0.5s ease;
+    }
+    .img6:hover{
+      transform: scale(0.8);
+    }
+    .img7{
+      
+      width: fit-content;
+      margin-left: 300px;
+      margin-top: 20px;
+      transition: transform 0.5s ease;
+    }
+    .img7:hover{
+      transform: scale(0.8);
+    }
+    .img8{
+      
+      width: fit-content;
+      margin-left: 930px;
+      margin-top: -566px;
+      transition: transform 0.5s ease;
+    }
+    .img8:hover{
+      transform: scale(0.8);
+    }
+    .mu{
+  width: 100%;
+  height: 200px;
+  background-color: #090905;
+  color: white;
+}
+======================= */
+/* 📱 RESPONSIVE DESIGN FOR MOBILE */
+/* ========================= */
+@media screen and (max-width: 768px) {
+  /* General */
+  body {
+    font-size: 14px;
+  }
+
+  .heading {
+    height: auto;
+    padding: 20px;
+    font-size: 16px;
+    text-align: center;
+    opacity: 0.9;
+    position: fixed;
+  }
+
+  .navbar ul {
+    flex-direction: column;
+    float: none;
+    align-items: center;
+    background: rgba(0, 0, 0, 0.9);
+  }
+
+  .navbar ul li a {
+    padding: 10px;
+    font-size: 15px;
+    text-align: center;
+  }
+
+  .main-div {
+    width: 100%;
+    height: auto;
+    position: relative;
+    padding-bottom: 100px;
+  }
+
+  /* Sidebar content rearranged */
+  .main-div .Browse,
+  .main-div .all-pro,
+  .main-div .best-sell,
+  .main-div .Comp,
+  .main-div .Drone-cam,
+  .main-div .Home-bs,
+  .main-div .Home-ps,
+  .main-div .Mobile,
+  .main-div .Sale,
+  .main-div .Speakers,
+  .main-div .Tab,
+  .main-div .TV-hoci,
+  .main-div .Wear-tech,
+  .main-div .Product,
+  .main-div .Prod {
+    position: relative;
+    margin: 10px 20px;
+  }
+
+  .main-div .Product {
+    font-size: 28px;
+    margin-top: 40px;
+    color: #fff;
+    text-align: center;
+  }
+
+  .pro {
+    font-size: 36px;
+    margin-top: 160px;
+    text-align: center;
+    position: relative;
+  }
+
+  .pro1 {
+    margin-top: 10px;
+    text-align: center;
+    font-size: 18px;
+  }
+
+  /* Filter box */
+  .fil-box {
+    width: 80%;
+    margin: 40px auto;
+  }
+
+  /* Images: single column */
+  .img1, .img2, .img3, .img4, .img5, .img6, .img7, .img8 {
+    width: 90%;
+    margin: 25px auto;
+    display: block;
+    transform: none;
+  }
+
+  .img1:hover, .img2:hover, .img3:hover, .img4:hover,
+  .img5:hover, .img6:hover, .img7:hover, .img8:hover {
+    transform: scale(1.03);
+  }
+
+  /* Footer */
+  .mu {
+    height: auto;
+    padding: 40px 20px;
+    text-align: center;
+  }
+}
+
+/* ========================= */
+/* 📱 EXTRA SMALL SCREEN (Phones <480px) */
+/* ========================= */
+@media screen and (max-width: 480px) {
+  .heading {
+    font-size: 14px;
+    padding: 15px;
+  }
+
+  .navbar ul li a {
+    padding: 8px;
+    font-size: 14px;
+  }
+
+  .pro {
+    font-size: 28px;
+  }
+
+  .fil-box {
+    width: 90%;
+    padding: 10px;
+  }
+
+  .img1, .img2, .img3, .img4, .img5, .img6, .img7, .img8 {
+    width: 95%;
+  }
+}

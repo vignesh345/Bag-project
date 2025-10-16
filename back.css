@@ -1,0 +1,449 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+.heading{
+    width: 100%;
+    height: 150px;
+    background-color:rgb(37, 35, 35);
+    color: white;
+    position: fixed;
+    opacity: 0.6;
+    font-size: 18px;
+}
+
+.navbar ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      float: right;
+      
+      
+    }
+    .searchbottom{
+      border-bottom: 1px solid rgb(255, 255, 255);
+    }
+
+    .navbar ul li {
+      position: relative;
+    }
+
+    .navbar ul li a  {
+      display: block;
+      padding: 10px 20px;
+      color: #fff;
+      text-decoration: none;
+     
+    }
+
+    .navbar ul li a:hover {
+      background: #555;
+    }
+
+    /* Dropdown menu */
+    .navbar ul li ul {
+      position: absolute;
+      /* top: 100%; */
+      left: 0;
+      background: #444;
+      min-width: 150px;
+      display: none;
+      flex-direction: column;
+      /* z-index: 99; */
+    }
+
+    .navbar ul li ul li a {
+      padding: 10px;
+      color: #fff;
+      border-bottom: 1px solid #555;
+    }
+
+    .navbar ul li ul li a:hover {
+      background: #666;
+    }
+
+    /* Show dropdown on hover */
+    .navbar ul li:hover > ul {
+      display: flex;
+    }
+
+/* .h3,ul,li,.dropdown{
+  display: inline;
+  margin: 7px;
+  padding: 10px;
+  margin-left: 20px;
+  
+}
+.dropdown,.li{
+ 
+  padding: 10px;
+  margin-top: 25px;
+  margin-left: 650px;
+
+}
+
+.dropbtn {
+  background-color:rgb(37, 35, 35);
+  color: white;
+  padding: 16px;
+  font-size: 16px;
+  border: none;
+  cursor: pointer;
+}
+
+
+.dropdown {
+  position: relative;
+  display: block;
+}
+
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #0f4640;
+  min-width: 160px;
+  box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+  z-index: 1;
+}
+
+
+.dropdown-content a {
+  color: rgb(255, 255, 255);
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+}
+
+
+.dropdown-content a:hover {background-color: #000000}
+
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+
+.dropdown:hover .dropbtn {
+  background-color: #000000;
+} */
+
+   .main-div{
+     position:absolute;
+    background-color: rgb(0, 0, 0);
+    width: 99vw;
+    height:350vw;
+    z-index: -2;
+    
+   
+   }
+
+   .main-div p{
+    color: rgb(255, 255, 255);
+   }
+
+   .main-div .home{
+    position: absolute;
+    margin-top: 17%;
+    margin-left: 2.1%;
+    list-style: none;
+   }
+
+   .main-div a{
+    text-decoration: none;
+    color: #ffffff;
+   }
+
+   .main-div .All-Product{
+    position: absolute;
+    margin-top: 17%;
+    margin-left: 7%;
+   }
+
+   .main-div .Browse{
+    position: absolute;
+    margin-top: 1%;
+    margin-left: 2%;
+    font-size: 24px;
+    font-weight: 20px;
+    color: #ffffff;
+   }
+
+   .main-div .hr{
+    position: absolute;
+    width: 12vw; 
+    margin-top: 4%;
+    margin-left:2.0%;
+    color: #111;
+   }
+
+   .main-div .all-pro{
+    position: absolute;
+    margin-top: 5%;
+    margin-left: 2.2%;
+    font-size: 17px;
+    color: #ffffff;
+   }
+  
+   .main-div .best-sell{
+    position: absolute;
+    margin-top: 7%;
+    margin-left: 2.2%;
+    font-size: 17px;
+    color: black;
+   }
+
+   .main-div .Comp{
+    position: absolute;
+    margin-top: 9%;
+    margin-left: 2.2%;
+    font-size: 17px;
+   }
+
+   .main-div .Drone-cam{
+    position: absolute;
+    margin-top: 11%;
+    margin-left: 2.2%;
+    font-size: 17px;
+   }
+
+   .main-div .Home-bs{
+    position: absolute;
+    margin-top: 13%;
+    margin-left: 2.2%;
+   }
+
+   .main-div .Home-ps{
+    position: absolute;
+    margin-top: 37.8%;
+    margin-left: 2.2%;
+    font-size: 17px;
+   }
+
+   .main-div .Mobile{
+    position: absolute;
+    font-size: 17px;
+    margin-left: 2.2%;
+    margin-top: 39.9%;
+   }
+
+   .main-div .Sale{
+    position: absolute;
+    font-size: 17px;
+    margin-top: 42%;
+    margin-left: 2.2%;
+   }
+
+   .main-div .Speakers{
+    position: absolute;
+    font-size: 17px;
+    margin-top: 44.1%;
+    margin-left: 2.2%;
+   }
+
+   .main-div .Tab{
+    position:absolute;
+    font-size: 17px;
+    margin-top: 46.2%;
+    margin-left: 2.2%;
+   }
+
+   .main-div .TV-hoci{
+    position: absolute;
+    font-size: 17px;
+    margin-top: 48.4%;
+    margin-left: 2.2%;
+   }
+
+   .main-div .Wear-tech{
+    position: absolute;
+    font-size: 17px;
+    margin-top: 50.6%;
+    margin-left: 2.2%;
+  }
+
+  .main-div .Product{
+    position: absolute;
+    font-size: 47px;
+    margin-top: 22.8%;
+    margin-left: 18%;
+    font-weight: bold;
+    color: #111;
+  }
+
+  .main-div .Prod{
+  position: absolute;
+   margin-top: 30%;
+   margin-left:18% ;
+   color: #111;
+  }
+  .pro{
+    color: rgb(255, 255, 255);
+    margin-top: 280px;
+    position: absolute;
+    margin-left: 30px;
+    font-size: 60px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+
+  }
+  .pro1{
+    color: rgb(255, 255, 255);
+    margin-top: 360px;
+    
+    margin-left: 30px;
+  }
+  /* js */
+  .fil-box {
+      width: 200px;
+      padding: 15px;
+      border: 1px solid #ccc;
+      border-radius: 10px;
+      margin-top: 240px;
+      margin-left: 30px;
+    }
+    .fil-title {
+      font-size: 18px;
+      font-weight: bold;
+      margin-bottom: 10px;
+      
+    }
+    .range-cont {
+      position: relative;
+      height: 40px;
+      
+    }
+    input[type="range"] {
+      position: absolute;
+      width: 100%;
+      top: 10px;
+      pointer-events: none;
+      -webkit-appearance: none;
+      background: none;
+      
+    }
+    input[type="range"]::-webkit-slider-thumb {
+      pointer-events: auto;
+      -webkit-appearance: none;
+      height: 16px;
+      width: 16px;
+      border-radius: 50%;
+      background: #c81313;
+      cursor: pointer;
+    }
+    .price-val {
+      margin-top: 15px;
+      display: flex;
+      justify-content: space-between;
+      font-weight: bold;
+      color: white;
+    }
+    .img1{
+      
+      width: fit-content;
+      margin-left: 300px;
+      margin-top: -300px;
+      
+    }
+    .img2{
+      
+      width: fit-content;
+      margin-left: 930px;
+      margin-top: -566px;
+    }
+    .img3{
+      
+      width: fit-content;
+      margin-left: 300px;
+      margin-top: 20px;
+
+    }
+    .img4{
+      
+      width: fit-content;
+      margin-left: 930px;
+      margin-top: -566px;
+    }
+    .img5{
+      
+      width: fit-content;
+      margin-left: 300px;
+      margin-top: 20px;
+    }
+    .img6{
+       
+      width: fit-content;
+      margin-left: 930px;
+      margin-top: -585px;
+    }
+    .img7{
+      
+      width: fit-content;
+      margin-left: 300px;
+      margin-top: 20px;
+    }
+    .img8{
+      
+      width: fit-content;
+      margin-left: 930px;
+      margin-top: -585px;
+    }
+    .img9{
+      
+      width: fit-content;
+      margin-left: 300px;
+      margin-top: 20px;
+    }
+    .img10{
+     
+      width: fit-content;
+      margin-left: 930px;
+      margin-top: -585px;
+    }
+    .img11{
+       
+      width: fit-content;
+      margin-left: 300px;
+      margin-top: 20px;
+    }
+    .img12{
+      
+      width: fit-content;
+      margin-left: 930px;
+      margin-top: -585px;
+    }
+    .img13{
+     
+      width: fit-content;
+      margin-left: 300px;
+      margin-top: 20px;
+    }
+    .img14{
+      
+      width: fit-content;
+      margin-left: 930px;
+      margin-top: -585px;
+    }
+    .img15{
+      
+      width: fit-content;
+      margin-left: 300px;
+      margin-top: 20px;
+    }
+    .img16{
+      
+      width: fit-content;
+      margin-left: 930px;
+      margin-top: -585px;
+    }
+    .mu{
+  width: 100%;
+  height: 200px;
+  background-color: #090905;
+  color: white;
+}
+    
+  
+    
+    
+  
